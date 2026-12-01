@@ -1,4 +1,10 @@
 (() => {
+  window.addEventListener('pageswap', (event) => {
+    const destination = event.activation?.entry?.url;
+    if (destination && new URL(destination).hash === '#site-footer') {
+      event.viewTransition?.skipTransition();
+    }
+  });
   const toggle = document.querySelector('.menu-toggle');
   const menu = document.querySelector('.mobile-navigation');
   if (!toggle || !menu) return;
