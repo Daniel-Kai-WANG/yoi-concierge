@@ -1,0 +1,47 @@
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.carousel-dots button {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  transition: width 480ms var(--ease-out);
+}
+.carousel-dots button:after {
+  content: '';
+  position: absolute;
+  height: 2px;
+  inset: calc(50% - 1px) 10px auto;
+  background: #f3efe778;
+  transition:
+    background-color var(--motion-ui) var(--ease-out),
+    opacity var(--motion-ui) var(--ease-out);
+}
+.carousel-dots button[aria-pressed='true'] {
+  width: 88px;
+}
+.carousel-dots button[aria-pressed='true']:after {
+  background: var(--gold);
+}
+.carousel-dots button:hover:after,
+.carousel-dots button:focus-visible:after {
+  background: var(--ivory);
+}
+@media (max-width: 600px) {
+  .carousel-dots {
+    gap: 0;
+  }
+  .carousel-dots button[aria-pressed='true'] {
+    width: 64px;
+  }
+}

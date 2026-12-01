@@ -1,0 +1,123 @@
+.intro {
+  padding-block: 86px;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+.intro .eyebrow {
+  margin-bottom: 20px;
+}
+.intro .section-heading {
+  font-size: clamp(28px, 2.5vw, 40px);
+}
+.intro-copy > p {
+  font-size: 16px;
+  line-height: 2.15;
+  max-width: 470px;
+}
+.intro-signature {
+  margin-top: 24px !important;
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 24px !important;
+  font-style: italic;
+  letter-spacing: 0.04em;
+}
+.experiences {
+  padding-block: var(--section-space);
+}
+.section-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  margin-bottom: 45px;
+}
+.section-title-row .eyebrow {
+  margin-bottom: 15px;
+}
+.section-title-row > p {
+  max-width: 330px;
+  font-size: 14px;
+  line-height: 2;
+}
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr 1fr;
+  gap: 32px;
+}
+.experience-card {
+  min-width: 0;
+}
+.experience-card:nth-child(2) {
+  padding-top: 72px;
+}
+.experience-card:nth-child(3) {
+  padding-top: 130px;
+}
+.experience-card .wp-block-image {
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  margin-bottom: 23px;
+  background: var(--surface);
+}
+.experience-card:first-child .wp-block-image {
+  aspect-ratio: 3/4;
+}
+.experience-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+  filter: brightness(0.88);
+}
+.experience-card:hover img {
+  transform: scale(1.035);
+}
+.experience-card .eyebrow {
+  font-size: 10px;
+  margin-bottom: 10px;
+}
+.experience-card h3 {
+  font-size: 26px;
+  letter-spacing: 0.08em;
+  margin-bottom: 13px;
+}
+.experience-card > p:not(.eyebrow) {
+  font-size: 16px;
+  line-height: 1.95;
+}
+.experience-card .text-link {
+  margin-top: 21px;
+  font-size: 13px;
+}
+.more-services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+.service-mini {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 17px;
+}
+.service-symbol {
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 28px;
+  line-height: 1.2;
+}
+.service-mini h3 {
+  font-size: 22px;
+  margin-bottom: 9px;
+  letter-spacing: 0.05em;
+}
+.service-mini p {
+  font-size: 16px;
+  line-height: 1.95;
+}

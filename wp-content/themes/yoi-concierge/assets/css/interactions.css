@@ -1,0 +1,113 @@
+a,
+button:not(.carousel-dots button),
+summary {
+  transition:
+    color var(--motion-ui) var(--ease-out),
+    background-color var(--motion-ui) var(--ease-out),
+    border-color var(--motion-ui) var(--ease-out),
+    opacity var(--motion-ui) var(--ease-out);
+}
+.button,
+.wp-block-button__link {
+  transition:
+    background-color var(--motion-ui) var(--ease-out),
+    border-color var(--motion-ui) var(--ease-out),
+    color var(--motion-ui) var(--ease-out),
+    transform var(--motion-fast) var(--ease-out),
+    box-shadow var(--motion-ui) var(--ease-out);
+}
+.button:active,
+.wp-block-button__link:active {
+  transform: translateY(1px) scale(0.98);
+}
+.text-link,
+.back-top,
+.social-links a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.language-switch a {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.language-switch,
+.header-actions {
+  flex-shrink: 0;
+}
+.language-switch {
+  gap: 0;
+}
+.language-switch a + a {
+  padding-left: 0;
+}
+.menu-toggle {
+  flex-shrink: 0;
+}
+.menu-toggle span {
+  transition: transform var(--motion-ui) var(--ease-out);
+}
+.mobile-navigation {
+  max-height: calc(100dvh - 105px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-shadow: 0 24px 36px #00000020;
+}
+.faq-list summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.faq-list summary:after {
+  content: '+';
+  top: 8px;
+  transition: transform var(--motion-ui) var(--ease-out);
+}
+.faq-list details[open] summary:after {
+  content: '+';
+}
+.faq-list details[open]:not([data-expanded='false']) summary:after {
+  transform: rotate(45deg);
+}
+@media (hover: hover) and (pointer: fine) {
+  .button:hover:not(:active),
+  .wp-block-button__link:hover:not(:active) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px #00000024;
+  }
+  .text-link:hover,
+  .back-top:hover,
+  .social-links a:hover,
+  .desktop-navigation a:hover,
+  .mobile-navigation a:hover,
+  .language-switch a:hover,
+  .faq-list summary:hover {
+    color: var(--gold);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 240ms;
+    animation-timing-function: ease-in-out;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    transition: none !important;
+  }
+}
+
+@media (max-width: 600px) and (min-height: 521px) {
+  .mobile-navigation {
+    max-height: calc(100dvh - 84px);
+  }
+}

@@ -1,0 +1,97 @@
+.button,
+.wp-block-button__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 13px 30px;
+  background: var(--gold);
+  color: var(--ink);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  border: 1px solid var(--gold);
+  border-radius: 0;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.button:hover,
+.wp-block-button__link:hover {
+  background: var(--ivory);
+  border-color: var(--ivory);
+  color: var(--ink);
+}
+.button-small {
+  min-height: 44px;
+  padding: 10px 21px;
+  font-size: 13px;
+}
+.button-outline {
+  color: var(--ivory);
+  background: transparent;
+  border-color: var(--line);
+}
+.text-link {
+  display: inline-block;
+  font-size: 14px;
+  color: var(--gold);
+  padding: 6px 0;
+  border-bottom: 1px solid var(--gold);
+  letter-spacing: 0.08em;
+}
+.text-link:hover {
+  color: var(--ivory);
+  border-color: var(--ivory);
+}
+.site-footer {
+  padding: 52px var(--gutter) 24px;
+  border-top: 1px solid var(--line);
+}
+.footer-top,
+.footer-bottom {
+  max-width: var(--content);
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.footer-top {
+  padding-bottom: 42px;
+}
+.footer-brand {
+  font: 32px var(--serif);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.footer-brand span {
+  font-size: 14px;
+  letter-spacing: 0.22em;
+  color: var(--gold);
+}
+.footer-top p {
+  font-size: 14px;
+}
+.back-top {
+  font-size: 13px;
+}
+.back-top span {
+  margin-left: 15px;
+  color: var(--gold);
+}
+.footer-bottom {
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+  color: var(--muted);
+}
+.footer-bottom .language-switch {
+  font-size: 12px;
+}
+.wp-site-blocks {
+  padding: 0;
+}
+.wp-block-image img {
+  vertical-align: middle;
+}

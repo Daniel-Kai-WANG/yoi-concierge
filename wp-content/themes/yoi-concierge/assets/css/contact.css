@@ -1,0 +1,94 @@
+.contact-section {
+  position: relative;
+  padding: 85px var(--gutter) 76px;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  overflow: hidden;
+  text-align: center;
+}
+.contact-section:before {
+  content: '';
+  position: absolute;
+  width: 560px;
+  height: 560px;
+  border: 1px solid rgba(201, 176, 139, 0.09);
+  border-radius: 50%;
+  left: calc(50% - 280px);
+  top: 38px;
+  pointer-events: none;
+}
+.contact-section > * {
+  position: relative;
+}
+.contact-section .eyebrow {
+  margin-bottom: 19px;
+}
+.contact-section h2 {
+  font-size: clamp(30px, 3.3vw, 48px);
+  letter-spacing: 0.08em;
+}
+.contact-description {
+  max-width: 570px;
+  margin: 23px auto 30px;
+  font-size: 16px;
+  line-height: 2;
+}
+.contact-channels {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.contact-pending {
+  color: var(--gold);
+  font-size: 15px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  border: 1px solid var(--line);
+  padding: 13px 25px;
+}
+.contact-seal {
+  font-family: var(--serif);
+  font-size: 19px;
+}
+.contact-note {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  margin-top: 25px;
+}
+.wechat-contact {
+  font-size: 14px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.wechat-id {
+  user-select: all;
+  color: var(--ivory);
+}
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 13px;
+  margin-top: 18px;
+  color: var(--gold);
+}
+.social-links:empty {
+  display: none;
+}
+.locale-en .section-heading {
+  letter-spacing: 0;
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.15;
+}
+.locale-en .experience-card h3,
+.locale-en .night-copy h2,
+.locale-en .contact-section h2 {
+  letter-spacing: 0;
+}
+.locale-en .night-copy h2 {
+  line-height: 1.1;
+  font-size: clamp(40px, 4.4vw, 66px);
+}

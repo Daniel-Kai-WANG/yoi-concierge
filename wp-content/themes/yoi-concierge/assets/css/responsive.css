@@ -1,0 +1,148 @@
+@media (min-width: 1800px) {
+  .hero-copy {
+    margin-left: max(0px, calc((100vw - 1500px) / 2 - var(--gutter)));
+  }
+  .hero {
+    max-height: 1050px;
+    height: 90svh;
+  }
+  .site-header {
+    padding-inline: max(var(--gutter), calc((100vw - 1600px) / 2));
+  }
+}
+@media (max-width: 1150px) {
+  .desktop-navigation {
+    gap: 20px;
+    font-size: 13px;
+  }
+  .header-actions {
+    gap: 16px;
+  }
+  .brand-lockup > span {
+    font-size: 23px;
+  }
+  .header-contact {
+    padding: 10px 14px;
+  }
+  .site-header {
+    gap: 20px;
+  }
+  .intro,
+  .approach,
+  .questions {
+    gap: 55px;
+  }
+  .hero {
+    min-height: 740px;
+  }
+  .experience-grid {
+    gap: 24px;
+  }
+  .footer-brand {
+    font-size: 26px;
+  }
+  .footer-top p {
+    font-size: 12px;
+  }
+}
+@media (max-width: 960px) {
+  .desktop-navigation {
+    display: none;
+  }
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    background: none;
+    border: 1px solid var(--line);
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    color: var(--ivory);
+  }
+  .menu-toggle span {
+    height: 1px;
+    width: 18px;
+    background: currentColor;
+    transition: transform 0.2s;
+  }
+  .menu-toggle[aria-expanded='true'] span:first-child {
+    transform: translateY(3.5px) rotate(45deg);
+  }
+  .menu-toggle[aria-expanded='true'] span:last-child {
+    transform: translateY(-3.5px) rotate(-45deg);
+  }
+  .hero {
+    min-height: 760px;
+  }
+  .hero h1 {
+    font-size: 54px;
+  }
+  .hero-side-note {
+    display: none;
+  }
+  .hero-copy {
+    max-width: 650px;
+  }
+  .intro {
+    gap: 45px;
+  }
+  .experience-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .experience-card:nth-child(2) {
+    padding-top: 65px;
+  }
+  .experience-card:nth-child(3) {
+    padding-top: 20px;
+    grid-column: 1/-1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
+  }
+  .experience-card:nth-child(3) .wp-block-image {
+    grid-row: 1/6;
+    aspect-ratio: 4/3;
+    margin: 0;
+  }
+  .experience-card:nth-child(3) .eyebrow {
+    align-self: end;
+  }
+  .experience-card:nth-child(3) .text-link {
+    justify-self: start;
+    align-self: start;
+    margin-top: 10px;
+  }
+  .more-services {
+    gap: 22px;
+  }
+  .service-mini {
+    grid-template-columns: 1fr;
+  }
+  .service-symbol {
+    font-size: 24px;
+  }
+  .approach,
+  .questions {
+    gap: 40px;
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+  .footer-top {
+    flex-wrap: wrap;
+  }
+  .footer-top p {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .footer-bottom {
+    flex-wrap: wrap;
+  }
+  .footer-bottom > span:nth-child(2) {
+    order: 3;
+    flex-basis: 100%;
+  }
+  .locale-en .hero h1 {
+    font-size: 76px;
+  }
+}

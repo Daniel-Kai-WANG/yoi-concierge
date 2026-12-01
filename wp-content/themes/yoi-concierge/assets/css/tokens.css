@@ -1,0 +1,32 @@
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('../fonts/cormorant-regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('../fonts/cormorant-italic.ttf') format('truetype');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-fast: 220ms;
+  --motion-ui: 360ms;
+  --ink: #10181d;
+  --surface: #162127;
+  --surface-light: #1c2a30;
+  --ivory: #f3efe7;
+  --muted: #abb3b4;
+  --gold: #c9b08b;
+  --line: rgba(201, 176, 139, 0.24);
+  --serif: 'Cormorant Garamond', 'Songti SC', 'Noto Serif CJK SC', SimSun, serif;
+  --sans:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --gutter: clamp(24px, 5vw, 88px);
+  --content: 1280px;
+  --section-space: clamp(80px, 9vw, 136px);
+}

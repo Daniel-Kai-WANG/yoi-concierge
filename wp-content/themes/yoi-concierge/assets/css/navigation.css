@@ -1,0 +1,115 @@
+.site-header {
+  height: 105px;
+  padding: 0 var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  border-bottom: 1px solid var(--line);
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 20;
+  background: linear-gradient(180deg, rgba(9, 16, 23, 0.75), rgba(9, 16, 23, 0.1));
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+.brand-mark {
+  font-family: var(--serif);
+  width: 45px;
+  height: 45px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  font-size: 27px;
+  line-height: 1;
+}
+.brand-lockup {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+.brand-lockup > span {
+  font-family: var(--serif);
+  font-size: 27px;
+  letter-spacing: 0.02em;
+}
+.brand-lockup small {
+  font-size: 10px;
+  letter-spacing: 0.28em;
+  color: var(--gold);
+  margin-top: 6px;
+}
+.desktop-navigation,
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.desktop-navigation {
+  font-size: 14px;
+  letter-spacing: 0.08em;
+}
+.desktop-navigation a {
+  position: relative;
+  padding: 12px 0;
+  white-space: nowrap;
+}
+.desktop-navigation a:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  transition: width 0.3s;
+}
+.desktop-navigation a:hover:after {
+  width: 100%;
+}
+.header-actions {
+  gap: 25px;
+}
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.language-switch a {
+  color: var(--muted);
+  padding: 8px 0;
+  min-width: 24px;
+  text-align: center;
+}
+.language-switch a[aria-current] {
+  color: var(--gold);
+}
+.language-switch a + a {
+  border-left: 1px solid var(--line);
+  padding-left: 12px;
+}
+.menu-toggle {
+  display: none;
+}
+.mobile-navigation {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--ink);
+  padding: 24px var(--gutter);
+  border-bottom: 1px solid var(--line);
+}
+.mobile-navigation a {
+  display: block;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
