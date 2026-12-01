@@ -120,9 +120,6 @@
   .service-mini {
     grid-template-columns: 1fr;
   }
-  .service-symbol {
-    font-size: 24px;
-  }
   .approach,
   .questions {
     gap: 40px;
