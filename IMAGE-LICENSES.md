@@ -15,3 +15,7 @@ Verified on 1 December 2026. Photographs were downloaded from the original Unspl
 WordPress creates smaller responsive variants on import. No third-party image hotlinks are used at runtime. The Tokyo photographs depict Tokyo; the other images illustrate their service category and do not claim a specific Japanese partner venue.
 
 Font: [Cormorant Garamond](https://fonts.google.com/specimen/Cormorant+Garamond), SIL Open Font License. Licence text is bundled with the font files.
+
+## WeChat contact card
+
+`assets/contact/wechat-contact.jpg` is the original contact image supplied by the site owner for publication in the enquiry section. It is not an Unsplash asset. The image is distributed unchanged and includes its original profile details and QR code.
