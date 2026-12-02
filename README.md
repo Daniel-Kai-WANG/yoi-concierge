@@ -1,4 +1,4 @@
-# YOI Concierge
+# Sakura Journeys
 
 Bilingual Japan concierge website, published from an editable WordPress theme. This repository contains the public static presentation for GitHub Pages.
 
